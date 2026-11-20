@@ -1,8 +1,8 @@
 {
   "source_blog": "https://smile.re-agent.info/blog/",
   "description": "戸建てリノベINFO(smile.re-agent.info)の記事とKNホームコラムの対応ログ。post_idが既知のものはチェック時にスキップされる。",
-  "last_checked_at": "2026-11-13",
-  "last_known_published_date": "2026-11-12",
+  "last_checked_at": "2026-11-20",
+  "last_known_published_date": "2026-11-14",
   "articles": [
     {
       "post_id": 13513,
@@ -466,6 +466,20 @@
       "title": "【第1回】不動産購入時に気をつけて欲しいこと4選：資金計画は「物件価格」だけで考えない",
       "status": "published",
       "kn_home_file": "column/baikyaku-shikin-keikaku-shohiyou-tedori.html"
+    },
+    {
+      "post_id": 13777,
+      "date": "2026-11-14",
+      "title": "【第2回】立地・周辺環境は「昼と夜」「平日と休日」で見る",
+      "status": "published",
+      "kn_home_file": "column/ritchi-kankyo-hazard-baikyaku-sakimawari.html"
+    },
+    {
+      "post_id": 13780,
+      "date": "2026-11-14",
+      "title": "【第3回】建物の状態・性能は「見た目」で判断しない",
+      "status": "published",
+      "kn_home_file": "column/tatemono-joutai-inspection-baikyaku-mae-junbi.html"
     }
   ],
   "check_note_2026-11-12": "11/06・11/09のチェックはweb_fetchが空応答を返していたのに「新着なし」と記録していた(誤り)。11/12にブラウザで確認し、13770(11/09公開)・13774(11/12公開)を検知。以後、月アーカイブや?m=が空応答のときは「新着なし」と判断せずブラウザで再確認すること"
