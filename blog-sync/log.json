@@ -1,8 +1,8 @@
 {
   "source_blog": "https://smile.re-agent.info/blog/",
   "description": "戸建てリノベINFO(smile.re-agent.info)の記事とKNホームコラムの対応ログ。post_idが既知のものはチェック時にスキップされる。",
-  "last_checked_at": "2026-11-20",
-  "last_known_published_date": "2026-11-14",
+  "last_checked_at": "2026-11-23",
+  "last_known_published_date": "2026-11-21",
   "articles": [
     {
       "post_id": 13513,
@@ -480,6 +480,20 @@
       "title": "【第3回】建物の状態・性能は「見た目」で判断しない",
       "status": "published",
       "kn_home_file": "column/tatemono-joutai-inspection-baikyaku-mae-junbi.html"
+    },
+    {
+      "post_id": 13785,
+      "date": "2026-11-21",
+      "title": "【第4回】不動産購入時に気をつけて欲しいこと4選：契約内容・重要事項説明は「わかったつもり」が一番危険",
+      "status": "published",
+      "kn_home_file": "column/baikyaku-keiyaku-juuyoujikou-tebatsuke-kyoukai-tokuyaku.html"
+    },
+    {
+      "post_id": 13789,
+      "date": "2026-11-21",
+      "title": "第1回 中古物件の見極め方:「安さ」だけで選ばないための5つの視点",
+      "status": "published",
+      "kn_home_file": "column/chuko-kodate-reno-kai-mikiwame-baikyaku-sakimawari.html"
     }
   ],
   "check_note_2026-11-12": "11/06・11/09のチェックはweb_fetchが空応答を返していたのに「新着なし」と記録していた(誤り)。11/12にブラウザで確認し、13770(11/09公開)・13774(11/12公開)を検知。以後、月アーカイブや?m=が空応答のときは「新着なし」と判断せずブラウザで再確認すること"
