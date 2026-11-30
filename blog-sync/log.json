@@ -1,8 +1,8 @@
 {
   "source_blog": "https://smile.re-agent.info/blog/",
   "description": "戸建てリノベINFO(smile.re-agent.info)の記事とKNホームコラムの対応ログ。post_idが既知のものはチェック時にスキップされる。",
-  "last_checked_at": "2026-11-27",
-  "last_known_published_date": "2026-11-21",
+  "last_checked_at": "2026-11-30",
+  "last_known_published_date": "2026-11-28",
   "articles": [
     {
       "post_id": 13513,
@@ -494,6 +494,13 @@
       "title": "第1回 中古物件の見極め方:「安さ」だけで選ばないための5つの視点",
       "status": "published",
       "kn_home_file": "column/chuko-kodate-reno-kai-mikiwame-baikyaku-sakimawari.html"
+    },
+    {
+      "post_id": 13792,
+      "date": "2026-11-28",
+      "title": "第2回 住宅ローンにリフォーム資金を組み込む:一体型ローンで失敗しない資金計画",
+      "status": "published",
+      "kn_home_file": "column/reform-ikkatsu-loan-kaite-sougo-yosan-baikyaku.html"
     }
   ],
   "check_note_2026-11-12": "11/06・11/09のチェックはweb_fetchが空応答を返していたのに「新着なし」と記録していた(誤り)。11/12にブラウザで確認し、13770(11/09公開)・13774(11/12公開)を検知。以後、月アーカイブや?m=が空応答のときは「新着なし」と判断せずブラウザで再確認すること"
