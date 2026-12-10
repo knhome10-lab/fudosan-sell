@@ -1,8 +1,8 @@
 {
   "source_blog": "https://smile.re-agent.info/blog/",
   "description": "戸建てリノベINFO(smile.re-agent.info)の記事とKNホームコラムの対応ログ。post_idが既知のものはチェック時にスキップされる。",
-  "last_checked_at": "2026-12-06",
-  "last_known_published_date": "2026-12-03",
+  "last_checked_at": "2026-12-10",
+  "last_known_published_date": "2026-12-07",
   "articles": [
     {
       "post_id": 13513,
@@ -508,6 +508,13 @@
       "title": "第3回 購入前にインスペクション:見えない不具合を先に知る",
       "status": "published",
       "kn_home_file": "column/kaite-inspection-kibou-baikyaku-taiou-kashi-hoken.html"
+    },
+    {
+      "post_id": 13802,
+      "date": "2026-12-07",
+      "title": "第4回 購入後のリフォームは省エネを検討する:快適さと光熱費を両立させる",
+      "status": "published",
+      "kn_home_file": "column/danne-reform-baikyaku-mae-hantei-mado-setsumei.html"
     }
   ],
   "check_note_2026-11-12": "11/06・11/09のチェックはweb_fetchが空応答を返していたのに「新着なし」と記録していた(誤り)。11/12にブラウザで確認し、13770(11/09公開)・13774(11/12公開)を検知。以後、月アーカイブや?m=が空応答のときは「新着なし」と判断せずブラウザで再確認すること"
