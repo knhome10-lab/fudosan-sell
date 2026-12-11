@@ -70,6 +70,12 @@
       .article-grid { grid-template-columns: 1fr; }
       .cta-box { padding: 1.5rem 1.25rem; }
     }
+    .theme-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 2.5rem; }
+    .theme-nav a { display: inline-block; padding: 0.4rem 0.9rem; border: 1px solid var(--border); border-radius: 2rem; background: #fff; font-size: 0.82rem; font-weight: 700; color: var(--navy-mid); text-decoration: none; }
+    .theme-nav a:hover { background: var(--gold-pale); }
+    .theme-section { margin-bottom: 3rem; scroll-margin-top: 1rem; }
+    .theme-title { font-size: 1.25rem; font-weight: 800; color: var(--navy); border-left: 5px solid var(--gold); padding-left: 0.8rem; margin-bottom: 0.4rem; }
+    .theme-lead { font-size: 0.88rem; color: var(--text-mid); margin-bottom: 1.2rem; line-height: 1.8; }
   </style>
 </head>
 <body>
@@ -96,531 +102,615 @@
       <p class="page-lead">空き家・相続不動産の売却に役立つ情報を、春日部市の不動産会社KNホームがお届けします。</p>
     </header>
 
-    <div class="article-grid">
-      <a class="article-card" href="./danne-reform-baikyaku-mae-hantei-mado-setsumei.html">
-        <span class="card-tag">売却の基礎知識</span>
-        <h2 class="card-title">売却前に断熱リフォームはすべき？——買い手が気にする窓・断熱と、売主が整えたい省エネ情報の考え方</h2>
-        <p class="card-desc">築年数の古い住宅は断熱性能が低いことが多く、買い手は購入後の省エネリフォームも含めて検討します。売却前に断熱改修を行うべきかの判断軸と、窓・断熱に関する情報を整えるポイントを解説します。</p>
-        <span class="card-meta"><span>2026年12月10日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./kaite-inspection-kibou-baikyaku-taiou-kashi-hoken.html">
-        <span class="card-tag">売却の流れ</span>
-        <h2 class="card-title">買い手から「インスペクションをしたい」と言われたら——売主が知っておきたい同意・立会い・結果の扱いと瑕疵保険の基礎知識</h2>
-        <p class="card-desc">中古住宅の買い手は、購入前にインスペクション（建物状況調査）を希望することがあります。売主が事前に知っておきたい同意・立会い・結果の扱い、既存住宅売買瑕疵保険との関係を解説します。</p>
-        <span class="card-meta"><span>2026年12月6日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./reform-ikkatsu-loan-kaite-sougo-yosan-baikyaku.html">
-        <span class="card-tag">資金計画</span>
-        <h2 class="card-title">「リフォーム費用込み」で予算を組む買い手——売主が知っておきたい一体型ローンと総予算の考え方</h2>
-        <p class="card-desc">中古物件を買ってリノベーションする人は、物件価格にリフォーム費用や諸費用を足した総予算で購入を判断します。一体型ローンの仕組みと、売主が売り出し価格や資料づくりに活かせるポイントを解説します。</p>
-        <span class="card-meta"><span>2026年11月30日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./chuko-kodate-reno-kai-mikiwame-baikyaku-sakimawari.html">
-        <span class="card-tag">売却の基礎知識</span>
-        <h2 class="card-title">リノベ目的の買い手は何を見ている？——売却前に整理しておきたい築年数・構造・劣化・法規制の5つの視点</h2>
-        <p class="card-desc">中古物件を買ってリノベーションする人は、築年数と耐震基準、構造、劣化のサイン、管理状態、法規制を見ています。売主が先回りして整理しておきたい資料と伝え方をまとめました。</p>
-        <span class="card-meta"><span>2026年11月23日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./baikyaku-keiyaku-juuyoujikou-tebatsuke-kyoukai-tokuyaku.html">
-        <span class="card-tag">売却の流れ</span>
-        <h2 class="card-title">売買契約の「わかったつもり」を防ぐ——売主が契約前に整理しておきたい手付解除・契約不適合責任・境界・特約のポイント</h2>
-        <p class="card-desc">不動産売却の契約では、手付解除、契約不適合責任、境界・越境、特約事項の確認不足がトラブルのもとになります。売主が契約前に整理しておきたいポイントを基礎から解説します。</p>
-        <span class="card-meta"><span>2026年11月23日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./tatemono-joutai-inspection-baikyaku-mae-junbi.html">
-        <span class="card-tag">売却の基礎知識</span>
-        <h2 class="card-title">「リフォーム済み」だけでは伝わらない——売却前に整えたい建物の状態・耐震・インスペクションの基礎知識</h2>
-        <p class="card-desc">買い手は建物の状態や性能を、見た目だけでなく履歴や書類で確認したいと考えています。リフォームの記録、耐震基準、建物状況調査（インスペクション）の基礎知識と売却前の準備を解説します。</p>
-        <span class="card-meta"><span>2026年11月20日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./ritchi-kankyo-hazard-baikyaku-sakimawari.html">
-        <span class="card-tag">売却の基礎知識</span>
-        <h2 class="card-title">買い手は「立地」をどう調べている？——売却前に資料でそろえておきたい徒歩分数・ハザード・周辺環境の情報</h2>
-        <p class="card-desc">買い手は物件の立地を、徒歩分数・生活利便・ハザードマップ・街の将来性などから調べています。売主が売却前に資料で先回りして示せる情報と、内覧時間帯の工夫をまとめました。</p>
-        <span class="card-meta"><span>2026年11月20日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./chimoku-baikyaku-mae-kakunin-nouchi-sanrin.html">
-        <span class="card-tag">土地・法規制</span>
-        <h2 class="card-title">売却前に確認したい「地目」——田・畑・山林・雑種地は宅地と何が違い、売却にどう影響するか</h2>
-        <p class="card-desc">土地の用途区分である「地目」は、売却のしやすさや手続きに影響します。相続した田畑・山林・雑種地を売る前に確認したいポイントを、売主目線で整理しました。</p>
-        <span class="card-meta"><span>2026年11月12日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./baikyaku-shikin-keikaku-shohiyou-tedori.html">
-        <span class="card-tag">資金計画</span>
-        <h2 class="card-title">売却は「売れた金額」ではなく「手取り」で考える——仲介手数料・登記・税金など売却時の諸費用の基礎知識</h2>
-        <p class="card-desc">不動産売却では、売れた金額から仲介手数料・登記費用・税金などの諸費用が引かれます。手取りの考え方と、800万円以下の物件で上限が変わった仲介手数料の特例を解説します。</p>
-        <span class="card-meta"><span>2026年11月12日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./chuko-mansion-ochiana-5-baikyaku-junbi-shiryo.html">
-        <span class="card-tag">マンション売却</span>
-        <h2 class="card-title">買い手は「見えないリスク」を見ている——中古マンション売却前に揃えたい5つの確認資料</h2>
-        <p class="card-desc">中古マンションの買い手は耐震基準・修繕積立金・管理形態・周辺環境・ハザードマップをチェックします。売却前に準備しておきたい資料と伝え方を、売主目線で整理しました。</p>
-        <span class="card-meta"><span>2026年11月1日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./tochi-tatemono-shisan-kachi-baikyaku-satei.html">
-        <span class="card-tag">査定・価格</span>
-        <h2 class="card-title">家の価値は「土地」と「建物」で別々に見られる——築年数が進んだ家を売るときの査定の考え方</h2>
-        <p class="card-desc">家の査定では土地と建物の価値が別々に見られ、築年数が進むほど土地の評価が中心になります。接道や用途地域などの土地条件を含め、売却前に押さえたい考え方を解説します。</p>
-        <span class="card-meta"><span>2026年11月1日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./kaite-henzai-hiritsu-30percent-baikyaku-kakaku.html">
-        <span class="card-tag">市場動向</span>
-        <h2 class="card-title">買い手の「借りられる額」と「無理なく返せる額」——金利上昇局面で売り出し価格をどう考えるか</h2>
-        <p class="card-desc">政策金利が1%程度に上がり、買い手の借入余力は変わっています。返済比率30%の目安と金利別の毎月返済額の試算から、売り出し価格を考えるヒントを解説します。</p>
-        <span class="card-meta"><span>2026年10月22日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./kasai-hoken-sagi-baikyaku-mae-shuuri-chuui.html">
-        <span class="card-tag">防犯・トラブル</span>
-        <h2 class="card-title">「保険で無料修理」の勧誘に注意——売却前の空き家・実家が狙われやすい火災保険トラブルと対処法</h2>
-        <p class="card-desc">自然災害の後に増える「火災保険で無料修理できます」という勧誘トラブル。売却を考える空き家・実家の所有者が気をつけたい手口と、契約前に確認したいポイントを解説します。</p>
-        <span class="card-meta"><span>2026年10月22日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./juuseikatsu-kihon-keikaku-hirosa-kijun-baikyaku.html">
-        <span class="card-tag">制度・政策</span>
-        <h2 class="card-title">「家の広さ」の国の目安が見直された——住生活基本計画の改定が売却と中古市場に与える影響</h2>
-        <p class="card-desc">2026年3月に改定された住生活基本計画で、住宅の広さの目安をめぐる考え方が変わりました。コンパクトな住まいへの評価が変わる中、売却時に押さえたい広さの見せ方を解説します。</p>
-        <span class="card-meta"><span>2026年10月8日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./jibun-ni-atta-jutaku-loan-kaite-baikyaku.html">
-        <span class="card-tag">買主目線</span>
-        <h2 class="card-title">買い手はどう住宅ローンを選ぶのか——借入先・金利タイプ・団信から読み解く売却のヒント</h2>
-        <p class="card-desc">買い手は借入先・金利タイプ・団信・諸費用をどう比べるのか。買い手の資金計画を知ることで見えてくる、売却価格の設定や交渉対応のヒントを解説します。</p>
-        <span class="card-meta"><span>2026年10月8日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./sumai-sagashi-mayoi-baikyaku-erabareru-kotsu.html">
-        <span class="card-tag">買主目線</span>
-        <h2 class="card-title">買い手はなぜ住まい探しで迷うのか——「選ばれる物件」になるための売却準備</h2>
-        <p class="card-desc">「良い物件なのに決めきれない」買い手の迷いの正体とは。買い手の比較の仕方を知ることで、内見の準備や情報の見せ方など「選ばれる売り方」のヒントが見えてきます。</p>
-        <span class="card-meta"><span>2026年10月8日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./igon-daiyo-shintaku-sozoku-fudousan.html">
-        <span class="card-tag">相続・税金</span>
-        <h2 class="card-title">「遺言代用信託」とは？——預金凍結と同じく、相続不動産も「動かせない期間」に備える</h2>
-        <p class="card-desc">配偶者が亡くなると預金口座は凍結されます。実は不動産も遺産分割が終わるまで売却できません。遺言代用信託の仕組みと不動産の備え方を解説します。</p>
-        <span class="card-meta"><span>2026年9月28日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./suigai-kaizoku-baikyaku-kokuchigimu.html">
-        <span class="card-tag">売却準備</span>
-        <h2 class="card-title">床上浸水は火災保険で補償される？——浸水歴のある不動産を売却する際に知っておきたいこと</h2>
-        <p class="card-desc">火災保険の水災補償の仕組みと、浸水歴のある不動産を売却する際の告知義務について解説します。</p>
-        <span class="card-meta"><span>2026年9月28日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./20dai-pairloan-choukiloan-baikyaku-shijou.html">
-        <span class="card-tag">市場動向</span>
-        <h2 class="card-title">20代の住宅購入急増とペアローン・超長期ローンの普及——新しい買い手層が不動産市場にもたらす変化</h2>
-        <p class="card-desc">20代の持ち家率が過去最高を更新。ペアローンや超長期ローンの普及を背景に、新しい買い手層が市場に参入している実態を解説します。</p>
-        <span class="card-meta"><span>2026年9月28日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./saitama-shinchiku-chuko-kakaku-doukou-202608.html">
-        <span class="card-tag">市場動向</span>
-        <h2 class="card-title">【2026年8月データ】埼玉県の新築・中古一戸建て価格動向——新築は横ばい、中古は大幅上昇の背景</h2>
-        <p class="card-desc">東京カンテイの最新データをもとに、埼玉県の新築・中古一戸建て価格の動向を分析。中古は前月比+8.4％と大きく上昇しました。</p>
-        <span class="card-meta"><span>2026年9月25日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./kinri-joushou-baikyaku-eikyou.html">
-        <span class="card-tag">不動産取引ガイド</span>
-        <h2 class="card-title">日銀の利上げが本格化、住宅ローン金利上昇は不動産売却にどう影響する？</h2>
-        <p class="card-desc">政策金利は31年ぶりの水準に。住宅ローン金利上昇局面で、ローンが残る実家・空き家の売却をどう考えるべきか解説します。</p>
-        <span class="card-meta"><span>2026年9月18日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./uchimi-check-baikyaku-junbi.html">
-        <span class="card-tag">売却の準備</span>
-        <h2 class="card-title">内見で買い手がチェックする10のポイント——空き家・実家を売る前に知っておきたい準備</h2>
-        <p class="card-desc">買い手が内見で見るポイントを知れば、売却前にやるべきこと・やらなくてよいことが見えてきます。</p>
-        <span class="card-meta"><span>2026年9月17日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./henkan-koteikinri-uridoki.html">
-        <span class="card-tag">不動産取引ガイド</span>
-        <h2 class="card-title">変動から固定への住宅ローン借り換えが急増中——負担増で「売却」も選択肢に</h2>
-        <p class="card-desc">フラット35への借換申込が前年度比3.4倍に急増。返済負担が重くなる場合の借り換えと売却の比較ポイントを解説します。</p>
-        <span class="card-meta"><span>2026年9月16日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./uridoki-hanbai-jiki.html">
-        <span class="card-tag">売却の準備</span>
-        <h2 class="card-title">不動産の「売り時」はいつ？繁忙期・閑散期から考える売却タイミング</h2>
-        <p class="card-desc">買い手が動く繁忙期（1〜3月・9〜10月）と、空き家・相続不動産ならではの売却タイミングの考え方を解説します。</p>
-        <span class="card-meta"><span>2026年9月15日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./chikufuru-toushika-jyuyou.html">
-        <span class="card-tag">売却の準備</span>
-        <h2 class="card-title">築古の木造住宅が投資家に注目される理由——「古いから売れない」とは限らない</h2>
-        <p class="card-desc">減価償却の仕組みから築古木造物件に注目する投資家層など、多様な買い手需要について解説します。</p>
-        <span class="card-meta"><span>2026年9月14日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./mokuzou-chukousou-shisan-kachi.html">
+    <!--themes-start-->
+    <nav class="theme-nav" aria-label="テーマ別">
+      <a href="#theme-akiya">空き家の売却・管理（13）</a>
+      <a href="#theme-sozoku">相続・登記・名義（10）</a>
+      <a href="#theme-loan">住宅ローン・金利（11）</a>
+      <a href="#theme-mansion">マンション売却（9）</a>
+      <a href="#theme-kaite">買い手の視点・売却準備（12）</a>
+      <a href="#theme-tatemono">建物・耐震・リフォーム（9）</a>
+      <a href="#theme-tochi">土地・法規制（3）</a>
+      <a href="#theme-shikin">売却のタイミング・資金計画（4）</a>
+      <a href="#theme-keiyaku">契約・告知・トラブル（4）</a>
+      <a href="#theme-market">市場動向・法改正・政策（8）</a>
+      <a href="#theme-knowledge">住まいの知識・新技術（3）</a>
+    </nav>
+
+    <section class="theme-section" id="theme-akiya">
+      <h2 class="theme-title">空き家の売却・管理</h2>
+      <p class="theme-lead">片付け・残置物・老朽化・管理など、空き家や実家を売る前後に知っておきたい情報です。</p>
+      <div class="article-grid">
+<a class="article-card" href="./menpa-kukan-akiya-katsuyou.html">
         <span class="card-tag">住宅の資産性</span>
-        <h2 class="card-title">木造建築技術の進化から考える、木造住宅の資産価値</h2>
-        <p class="card-desc">CLTなど木造建築技術の進化と中高層木造建築の広がりから、木造戸建て住宅の資産価値を考えます。</p>
-        <span class="card-meta"><span>2026年9月13日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./sumikae-shikin-keikaku.html">
-        <span class="card-tag">売却の準備</span>
-        <h2 class="card-title">住み替えの資金計画は「今の家がいくらで売れるか」から逆算する</h2>
-        <p class="card-desc">住み替えの資金計画で最初に確認すべき「今の家の売却価格」の重要性を解説します。</p>
-        <span class="card-meta"><span>2026年9月12日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./tawamansion-shuzen-futan-baikyaku.html">
-        <span class="card-tag">不動産市場動向</span>
-        <h2 class="card-title">タワーマンションの修繕積立金が高騰中——将来の負担を見据えた売却という選択</h2>
-        <p class="card-desc">タワマン修繕積立金の高騰と築30年前後の「崖」リスクを整理し、将来を見据えた資産の見直し方を解説します。</p>
-        <span class="card-meta"><span>2026年9月11日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./menpa-kukan-akiya-katsuyou.html">
-        <span class="card-tag">住宅の資産性</span>
-        <h2 class="card-title">「メンパ」という新しい価値観——空き家の部屋数の多さが強みになる理由</h2>
+        <h3 class="card-title">「メンパ」という新しい価値観——空き家の部屋数の多さが強みになる理由</h3>
         <p class="card-desc">心の満足感を重視する「メンパ」という価値観から、実家・空き家の部屋数の多さが持つ強みを解説します。</p>
         <span class="card-meta"><span>2026年9月10日</span><span class="card-more">読む ›</span></span>
       </a>
-      <a class="article-card" href="./flat35-3percent-urikyaku-eikyou.html">
-        <span class="card-tag">不動産取引ガイド</span>
-        <h2 class="card-title">フラット35が過去最高水準へ——住宅ローン金利上昇は売却市場にどう影響する？</h2>
-        <p class="card-desc">フラット35は2026年4月の2.49%から9月には3.46%まで上昇。売却を考える際に押さえておきたいポイントを解説します。</p>
-        <span class="card-meta"><span>2026年9月9日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./shuzen-hiyou-koutou-yuusen-junni.html">
-        <span class="card-tag">資金計画</span>
-        <h2 class="card-title">住宅の修繕費用が高騰中——「直して住み続ける」か「今の価格で売る」かの判断軸</h2>
-        <p class="card-desc">外壁塗装・屋根修理の費用は過去5年で2割以上上昇。修繕にお金をかけるか、今の価格で売るかを判断する考え方を解説します。</p>
-        <span class="card-meta"><span>2026年9月8日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./3d-printer-jyutaku-shisan-kachi.html">
-        <span class="card-tag">住宅の資産性</span>
-        <h2 class="card-title">3Dプリンター住宅は資産価値にどう影響する？新技術と中古住宅市場の今後</h2>
-        <p class="card-desc">低価格・短工期が魅力の3Dプリンター住宅。日本での課題と、中古住宅市場・資産価値への影響を考えます。</p>
-        <span class="card-meta"><span>2026年8月31日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./mansion-kodate-ondosa.html">
-        <span class="card-tag">不動産市場動向</span>
-        <h2 class="card-title">マンションは高騰続く、戸建・土地は踊り場に？——国交省データで見る資産クラス別の温度差</h2>
-        <p class="card-desc">国交省データで見ると、マンション価格は前年比+8〜9％台の上昇が継続する一方、戸建・住宅地は伸びが鈍化。資産クラス別の値動きの違いを解説します。</p>
-        <span class="card-meta"><span>2026年8月30日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./mansion-reform-hani-baikyaku-junbi.html">
-        <span class="card-tag">リフォーム・設備</span>
-        <h2 class="card-title">マンションのリフォームはどこまでできる？売却前に知っておきたい専有部分と共用部分の境界</h2>
-        <p class="card-desc">専有部分と共用部分の境界、管理規約の確認ポイント、売却前にリフォームすべきかどうかの考え方を解説します。</p>
-        <span class="card-meta"><span>2026年8月25日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./jutaku-roan-genzei-tezan-saidaika.html">
-        <span class="card-tag">資金計画</span>
-        <h2 class="card-title">住宅ローン減税と税制改正を踏まえた「手残り最大化」の資金戦略</h2>
-        <p class="card-desc">査定価格＝手元に残るお金ではありません。譲渡所得税や3,000万円特別控除を踏まえた資金計画のポイントを解説します。</p>
-        <span class="card-meta"><span>2026年8月19日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./fudousan-kakaku-shisu-tenbou.html">
-        <span class="card-tag">不動産市場動向</span>
-        <h2 class="card-title">国交省データで見る住宅価格の現状と5年後の展望——南関東圏（埼玉）の戸建・住宅地価格を検証する</h2>
-        <p class="card-desc">国交省「不動産価格指数」で南関東圏の戸建・住宅地価格を検証。上昇の勢いに変化の兆しが見える中、今後5年をどう考えるか解説します。</p>
-        <span class="card-meta"><span>2026年8月16日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./reform-bohan-taisaku-akiya-uridoki.html">
+<a class="article-card" href="./reform-bohan-taisaku-akiya-uridoki.html">
         <span class="card-tag">空き家管理</span>
-        <h2 class="card-title">空き家・売却中の防犯対策——内覧前に見直したいポイント</h2>
+        <h3 class="card-title">空き家・売却中の防犯対策——内覧前に見直したいポイント</h3>
         <p class="card-desc">空き巣は「入りやすく見つかりにくい家」を狙います。空き家・売却中物件の防犯対策と内覧時の印象アップのポイントを解説。</p>
         <span class="card-meta"><span>2026年8月13日</span><span class="card-more">読む ›</span></span>
       </a>
-      <a class="article-card" href="./natsu-akiya-kanri-atsusa-taisaku.html">
+<a class="article-card" href="./natsu-akiya-kanri-atsusa-taisaku.html">
         <span class="card-tag">空き家管理</span>
-        <h2 class="card-title">夏の空き家管理、暑さ対策と点検のポイント——放置が招く劣化リスク</h2>
+        <h3 class="card-title">夏の空き家管理、暑さ対策と点検のポイント——放置が招く劣化リスク</h3>
         <p class="card-desc">相続した実家や空き家の夏場の管理ポイントと熱中症対策をまとめました。管理が難しい場合は売却という選択肢も。</p>
         <span class="card-meta"><span>2026年8月9日</span><span class="card-more">読む ›</span></span>
       </a>
-      <a class="article-card" href="./fudosan-deguchi-senryaku.html">
-        <span class="card-tag">不動産市場動向</span>
-        <h2 class="card-title">大手ハウスメーカーが北米に活路、人口減少時代の不動産「出口戦略」とは</h2>
-        <p class="card-desc">住友林業・積水ハウス・大和ハウス・大東建託が相次いで北米で数千億円規模の事業拡大。国内の住宅需要縮小を見据えた不動産の出口戦略を解説します。</p>
-        <span class="card-meta"><span>2026年8月6日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./shouene-kijun-kyouka-baikyaku-kachi.html">
-        <span class="card-tag">不動産取引ガイド</span>
-        <h2 class="card-title">省エネ基準強化で変わる不動産価値——「説明できる物件」が売れる時代に</h2>
-        <p class="card-desc">2026年の省エネ基準強化で、中古住宅の売却にも「性能を説明できるかどうか」が影響し始めています。売主が取るべき対策を解説。</p>
-        <span class="card-meta"><span>2026年8月5日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./akiya-setsubi-koushin-ih-uridoki.html">
+<a class="article-card" href="./akiya-setsubi-koushin-ih-uridoki.html">
         <span class="card-tag">リフォーム・設備</span>
-        <h2 class="card-title">空き家・実家のガスコンロはIHに交換すべき？売却前の設備更新の考え方</h2>
+        <h3 class="card-title">空き家・実家のガスコンロはIHに交換すべき？売却前の設備更新の考え方</h3>
         <p class="card-desc">ガスコンロからIHへの交換は15〜30万円ほどが目安。売却を控えた空き家・実家の設備更新は費用対効果の見極めが大切です。</p>
         <span class="card-meta"><span>2026年8月1日</span><span class="card-more">読む ›</span></span>
       </a>
-      <a class="article-card" href="./jusho-henko-toki-gimuka-baikyaku.html">
-        <span class="card-tag">不動産取引ガイド</span>
-        <h2 class="card-title">住所等変更登記の義務化、売却前に必ず確認したい実務ポイント</h2>
-        <p class="card-desc">2026年4月施行の住所等変更登記義務化。売却時に登記情報が未整備だと決済が止まるリスクも。確認すべきポイントを解説。</p>
-        <span class="card-meta"><span>2026年7月28日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./akiya-yobigun-saitama.html">
+<a class="article-card" href="./akiya-yobigun-saitama.html">
         <span class="card-tag">空き家問題</span>
-        <h2 class="card-title">埼玉県の空き家率は全国最低水準。それでも「空き家予備軍」に要注意な理由</h2>
+        <h3 class="card-title">埼玉県の空き家率は全国最低水準。それでも「空き家予備軍」に要注意な理由</h3>
         <p class="card-desc">埼玉県の空き家率は全国47位と低水準ですが、放置型の空き家は増加傾向です。自分の物件が空き家予備軍になっていないか確認しましょう。</p>
         <span class="card-meta"><span>2026年7月28日</span><span class="card-more">読む ›</span></span>
       </a>
-      <a class="article-card" href="./roukyuka-akiya-baikyaku.html">
+<a class="article-card" href="./roukyuka-akiya-baikyaku.html">
         <span class="card-tag">空き家問題</span>
-        <h2 class="card-title">老朽化した空き家、そのままの状態での放置は危険です！</h2>
+        <h3 class="card-title">老朽化した空き家、そのままの状態での放置は危険です！</h3>
         <p class="card-desc">修繕・解体なしで売却可能です。放置するリスクと、そのままの状態で相談・売却する方法を解説します。</p>
         <span class="card-meta"><span>2026年7月23日</span><span class="card-more">読む ›</span></span>
       </a>
-      <a class="article-card" href="./fudousan-seisaku-2026.html">
-        <span class="card-tag">不動産政策</span>
-        <h2 class="card-title">骨太方針2026から考える、現状と今後の不動産業界の行方</h2>
-        <p class="card-desc">空き家900万戸・管理不全空家と固定資産税6倍・所有者不明土地・相続登記義務化など、不動産を取り巻く政策の現状と今後を解説します。</p>
-        <span class="card-meta"><span>2026年7月23日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./fudousan-houkaisei-2026-mikiwame.html">
-        <span class="card-tag">不動産取引ガイド</span>
-        <h2 class="card-title">2026年の不動産法改正まとめ——「売れる状態」を整えてから売却を始めるべき理由</h2>
-        <p class="card-desc">住所等変更登記の義務化、省エネ基準強化、住宅ローン減税の見直し。2026年に売却を考える方が押さえておきたい制度変更をまとめました。</p>
-        <span class="card-meta"><span>2026年7月22日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./akiya-tokyo.html">
+<a class="article-card" href="./akiya-tokyo.html">
         <span class="card-tag">空き家問題</span>
-        <h2 class="card-title">東京の空き家90万戸・「予備軍」100万戸——実家をお持ちの方が今知るべき現状とリスク</h2>
+        <h3 class="card-title">東京の空き家90万戸・「予備軍」100万戸——実家をお持ちの方が今知るべき現状とリスク</h3>
         <p class="card-desc">東京都の空き家は全国最多の約90万戸。放置すると固定資産税が最大6倍になるリスクも。現状と今からできる備えを解説します。</p>
         <span class="card-meta"><span>2026年7月18日</span><span class="card-more">読む ›</span></span>
       </a>
-      <a class="article-card" href="./taishin-seino-baikyaku-setsumei.html">
-        <span class="card-tag">売却準備</span>
-        <h2 class="card-title">「地震に強い家」の耐震性能、売却時にどう伝える？——旧耐震・新耐震と耐震等級の基礎知識</h2>
-        <p class="card-desc">旧耐震・新耐震基準の境目は1981年6月。耐震等級や耐震基準適合証明書など、売却時に耐震性能を正しく伝えるポイントを整理します。</p>
-        <span class="card-meta"><span>2026年7月15日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./chihou-ijuu-jitaku-baikyaku.html">
-        <span class="card-tag">売却のタイミング</span>
-        <h2 class="card-title">現役世代の地方移住が加速——移住資金を確保するための「今の家の売却」という選択</h2>
-        <p class="card-desc">2025年の移住相談件数は5年連続で過去最多を更新。移住を実現するための資金計画と、今の家を売却するタイミングの考え方を解説します。</p>
-        <span class="card-meta"><span>2026年7月12日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./akiya-zei-neyagawa.html">
+<a class="article-card" href="./akiya-zei-neyagawa.html">
         <span class="card-tag">空き家・税制</span>
-        <h2 class="card-title">寝屋川市「空き家税」とは？</h2>
+        <h3 class="card-title">寝屋川市「空き家税」とは？</h3>
         <p class="card-desc">全国初の空き家税導入で注目される寝屋川市の事例から、空き家を取り巻く税制の最新動向を読み解きます。</p>
         <span class="card-meta"><span>2026年7月10日</span><span class="card-more">読む ›</span></span>
       </a>
-      <a class="article-card" href="./mokuzou-zaishitsu-madori-jiyuudo.html">
-        <span class="card-tag">住宅の資産性</span>
-        <h2 class="card-title">木造建材の進化と間取りの自由度——中古の木造住宅でもリノベーションで理想の間取りは実現できる</h2>
-        <p class="card-desc">集成材やCLTなど建材の進化と、在来軸組工法の間取り変更の自由度を解説。中古の木造住宅もリノベーション前提の売却で強みになります。</p>
-        <span class="card-meta"><span>2026年7月8日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./akiya-zanchibutsu.html">
+<a class="article-card" href="./akiya-zanchibutsu.html">
         <span class="card-tag">空き家売却</span>
-        <h2 class="card-title">空き家の荷物・残置物そのままで売れる？</h2>
+        <h3 class="card-title">空き家の荷物・残置物そのままで売れる？</h3>
         <p class="card-desc">家財道具が残ったままでも売却は可能です。残置物OKの現況買取の仕組みと注意点を分かりやすく解説します。</p>
         <span class="card-meta"><span>2026年7月6日</span><span class="card-more">読む ›</span></span>
       </a>
-      <a class="article-card" href="./akiya-katazuke.html">
+<a class="article-card" href="./akiya-katazuke.html">
         <span class="card-tag">空き家売却</span>
-        <h2 class="card-title">空き家の片付けなしで売る方法とは？残置物OK買取の仕組み</h2>
+        <h3 class="card-title">空き家の片付けなしで売る方法とは？残置物OK買取の仕組み</h3>
         <p class="card-desc">「片付けが大変で売れない」は誤解です。片付け・清掃不要でそのまま売却できる現況買取について解説します。</p>
         <span class="card-meta"><span>2026年6月23日</span><span class="card-more">読む ›</span></span>
       </a>
-      <a class="article-card" href="./sozoku-baibai.html">
-        <span class="card-tag">相続・売却手順</span>
-        <h2 class="card-title">埼玉・春日部で相続した不動産を売却する手順【司法書士と連携】</h2>
-        <p class="card-desc">相続不動産を売却するまでの流れと必要な手続きを整理。司法書士と連携して進めるメリットも紹介します。</p>
-        <span class="card-meta"><span>2026年6月23日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./sozoku-toki-gimuuka.html">
-        <span class="card-tag">相続登記・法律</span>
-        <h2 class="card-title">相続登記義務化とは？2024年4月から何が変わったか解説</h2>
-        <p class="card-desc">2024年4月から相続登記が義務化され、怠ると10万円以下の過料の対象に。制度の内容と対応方法を解説します。</p>
-        <span class="card-meta"><span>2026年6月23日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./akiya-kasukabe.html">
+<a class="article-card" href="./akiya-kasukabe.html">
         <span class="card-tag">空き家売却</span>
-        <h2 class="card-title">春日部市の空き家売却完全ガイド【2026年最新版】</h2>
+        <h3 class="card-title">春日部市の空き家売却完全ガイド【2026年最新版】</h3>
         <p class="card-desc">売却の流れ・相場・片付け不要の方法・相続登記義務化まで、春日部市で空き家を売りたい方が知っておくべき情報を網羅しました。</p>
         <span class="card-meta"><span>2026年6月21日</span><span class="card-more">読む ›</span></span>
       </a>
-      <a class="article-card" href="./chikufuru-mansion-deguchi-senryaku-baikyaku.html">
-        <span class="card-tag">売却のタイミング</span>
-        <h2 class="card-title">築古マンションの「出口」、建て替え・敷地売却だけじゃない——法改正で高まる早期売却という選択肢</h2>
-        <p class="card-desc">2026年4月施行の改正区分所有法で決議要件が緩和されましたが、建て替え費用の負担は依然重く、早期売却という選択肢を解説します。</p>
-        <span class="card-meta"><span>2026年6月17日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./kodate-mansion-uriyasusa-hikaku.html">
-        <span class="card-tag">売却戦略</span>
-        <h2 class="card-title">戸建てとマンション、売りやすいのはどっち？——買主の選び方から考える売却戦略</h2>
-        <p class="card-desc">戸建てとマンションでは、買主が重視するポイントも売れやすさの傾向も異なります。買主の住宅選びの視点から、それぞれの売却戦略を解説します。</p>
-        <span class="card-meta"><span>2026年6月15日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./sozokuzei-kazei-taisho-baikyaku-mieruka.html">
-        <span class="card-tag">相続・空き家</span>
-        <h2 class="card-title">相続税の課税対象は10人に1人——申告漏れを防ぐには不動産の「見える化」から</h2>
-        <p class="card-desc">2024年の相続税課税割合は10.4%、東京都は20%に達しました。申告漏れを防ぐために重要な、不動産の資産価値の「見える化」について解説します。</p>
-        <span class="card-meta"><span>2026年6月13日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./kaite-shiten-baikyaku-junbi.html">
+<a class="article-card" href="./kominka-akiya-baikyaku-check.html">
         <span class="card-tag">売却準備</span>
-        <h2 class="card-title">買主はここを見ている——マイホーム購入の基礎知識から逆算する売却準備</h2>
-        <p class="card-desc">マイホーム購入を検討する買主がチェックする流れや判断基準を知ることで、空き家・実家の売却準備に活かすポイントを解説します。</p>
-        <span class="card-meta"><span>2026年6月11日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./teiki-shakuya-chintai-shusen-baikyaku.html">
-        <span class="card-tag">売却のタイミング</span>
-        <h2 class="card-title">都心マンションで急増する「定期借家契約」——賃貸経営の出口戦略として売却も選択肢に</h2>
-        <p class="card-desc">港区で約4割に達するなど、都心マンションで急増する定期借家契約。賃貸経営を続けるか、今の価格で売却するかを考えるポイントを解説します。</p>
-        <span class="card-meta"><span>2026年6月9日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./unit-bath-size-baikyaku-reform.html">
-        <span class="card-tag">売却準備</span>
-        <h2 class="card-title">売却前の浴室リフォーム、費用対効果はある？ユニットバスのサイズ規格から考える</h2>
-        <p class="card-desc">ユニットバスのサイズ規格（1216・1616など）を踏まえ、空き家・実家の売却前に浴室リフォームをすべきかどうかの考え方を解説します。</p>
-        <span class="card-meta"><span>2026年6月7日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./perovskite-taiyoden-jyutaku-shisankachi.html">
-        <span class="card-tag">住宅の資産性</span>
-        <h2 class="card-title">次世代太陽電池「ペロブスカイト」が普及すると、既存住宅の資産価値はどう変わる？</h2>
-        <p class="card-desc">日本発の次世代太陽電池「ペロブスカイト」が普及した場合、既存の戸建て・空き家の資産価値や売却にどう影響するかを解説します。</p>
-        <span class="card-meta"><span>2026年6月5日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./sozoku-digital-shisan-uridoki.html">
-        <span class="card-tag">相続・空き家</span>
-        <h2 class="card-title">相続で見落としがちな「デジタル資産」——実家の売却・整理と合わせて進めたい相続手続き</h2>
-        <p class="card-desc">ネット銀行や証券口座などのデジタル資産は相続の際に見落とされがちです。実家の片付け・売却と合わせて確認したいポイントを解説します。</p>
-        <span class="card-meta"><span>2026年6月3日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./kenchiku-yurai-kotoba-jiyutaku.html">
-        <span class="card-tag">住まいの豆知識</span>
-        <h2 class="card-title">「大黒柱」「敷居が高い」——建築に由来する日本語と、家づくりの知恵</h2>
-        <p class="card-desc">日常的に使う言葉の中には建築に由来するものが数多くあります。言葉の背景を通じて、日本の住まいの文化と知恵を紹介します。</p>
-        <span class="card-meta"><span>2026年6月1日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./saikenchiku-kahi-baikyaku-check.html">
-        <span class="card-tag">売却準備</span>
-        <h2 class="card-title">再建築の可否は売却価格を左右する——古家付き土地・空き家を売る前に確認したい接道・法規制のポイント</h2>
-        <p class="card-desc">接道義務・セットバック・既存不適格など、再建築の可否に関わる法規制を整理し、古家付き土地・空き家の売却前の注意点を解説します。</p>
-        <span class="card-meta"><span>2026年5月29日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./sumaato-touki-jusho-kanri.html">
-        <span class="card-tag">売却準備</span>
-        <h2 class="card-title">「スマート変更登記」で変わる住所管理——売却前に整理しておきたい登記実務のポイント</h2>
-        <p class="card-desc">2026年4月開始の「スマート変更登記」制度と、売却前に整理しておきたい登記実務のポイントを解説します。</p>
-        <span class="card-meta"><span>2026年5月26日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./kominka-akiya-baikyaku-check.html">
-        <span class="card-tag">売却準備</span>
-        <h2 class="card-title">古民家・空き家を売る前に確認しておきたい、買主目線のチェックポイント</h2>
+        <h3 class="card-title">古民家・空き家を売る前に確認しておきたい、買主目線のチェックポイント</h3>
         <p class="card-desc">古民家・空き家の購入検討者が確認する基礎・耐震・登記・建築制限のポイントを整理し、売却前の準備を解説します。</p>
         <span class="card-meta"><span>2026年5月23日</span><span class="card-more">読む ›</span></span>
       </a>
-      <a class="article-card" href="./mansion-kanri-ketsugi-kaisei.html">
-        <span class="card-tag">市場動向</span>
-        <h2 class="card-title">マンション管理組合の意思決定はどう変わる？——2026年法改正が資産価値・売却に与える影響</h2>
-        <p class="card-desc">2026年4月施行の改正区分所有法で決議ルールが変わります。売却前に知っておきたい影響を解説します。</p>
-        <span class="card-meta"><span>2026年5月20日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./ai-souba-haaku-baikyaku-senryaku.html">
-        <span class="card-tag">売却準備</span>
-        <h2 class="card-title">売却でも進む「情報武装」——AIで相場・適正価格を把握しておくメリット</h2>
-        <p class="card-desc">買主のAI活用が進む中、売主側もAIで相場感を把握しておくメリットを解説します。</p>
-        <span class="card-meta"><span>2026年5月17日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./chukomansion-kanri-taishin-shuzen-3ten.html">
-        <span class="card-tag">売却準備</span>
-        <h2 class="card-title">中古マンション売却前に整理しておきたい「管理・耐震・修繕積立金」の3点</h2>
-        <p class="card-desc">買主が重視する管理・耐震・修繕積立金の3点を売主目線で整理し、売却前の準備を解説します。</p>
-        <span class="card-meta"><span>2026年5月14日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./fuufu-kyouyuu-meigi-baikyaku-zeimu.html">
-        <span class="card-tag">相続・税金</span>
-        <h2 class="card-title">共有名義不動産の売却——夫婦間の財産・名義・税金整理で知っておきたいこと</h2>
-        <p class="card-desc">離婚・相続で増える共有名義不動産の売却。財産分与や名義預金の考え方を解説します。</p>
-        <span class="card-meta"><span>2026年5月11日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./kinri-taipu-kaite-kounyuuryoku-baikyaku.html">
-        <span class="card-tag">市場動向</span>
-        <h2 class="card-title">住宅ローン金利のタイプが買い手の購買力を左右する——売り出し価格戦略への影響</h2>
-        <p class="card-desc">住宅ローン金利の上昇が買主の借入可能額に与える影響と、売却戦略への活かし方を解説します。</p>
-        <span class="card-meta"><span>2026年5月8日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./jikobukken-kodokushi-kokuchigimu.html">
+<a class="article-card" href="./akiya-jishin-taisaku-baikyaku-kentou.html">
         <span class="card-tag">相続・空き家</span>
-        <h2 class="card-title">孤独死は必ず「事故物件」になる？——売却時に知っておきたい告知義務とガイドライン</h2>
-        <p class="card-desc">国交省ガイドラインに基づく孤独死・事故物件の告知義務の考え方を解説します。</p>
-        <span class="card-meta"><span>2026年5月5日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./kosodate-sedai-appeal-baikyaku.html">
-        <span class="card-tag">売却準備</span>
-        <h2 class="card-title">子育て世代に選ばれる家の条件——売却時にアピールすべきポイント</h2>
-        <p class="card-desc">子育て世代が重視する住宅選びの視点を整理し、売却時のアピール方法を解説します。</p>
-        <span class="card-meta"><span>2026年5月2日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./shuzenkin-neagari-tekisei-baikyaku.html">
-        <span class="card-tag">市場動向</span>
-        <h2 class="card-title">マンション管理費・修繕積立金の値上げラッシュ——「適正水準」を売却時にどう伝えるか</h2>
-        <p class="card-desc">全国で進む管理費・修繕積立金の値上げ。売却前に確認したい適正水準の考え方を解説します。</p>
-        <span class="card-meta"><span>2026年4月29日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./chukoju-neraime-chikunen-baikyaku.html">
-        <span class="card-tag">売却準備</span>
-        <h2 class="card-title">「築20〜25年」の中古戸建てが狙い目と言われる理由——売却時に伝えたい強み</h2>
-        <p class="card-desc">耐震性・設備・価格のバランスが良いとされる「築20〜25年」の中古戸建て。売却時にアピールしたい強みを解説します。</p>
-        <span class="card-meta"><span>2026年4月26日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./mansion-kanrikumiai-baisho-sekinin-saikosai.html">
-        <span class="card-tag">市場動向</span>
-        <h2 class="card-title">マンション共用部の漏水、管理組合が賠償責任を負う時代に——2026年最高裁判決と売却前の確認点</h2>
-        <p class="card-desc">2026年の最高裁判決で注目された管理組合の賠償責任。マンション売却前に確認しておきたいポイントを解説します。</p>
-        <span class="card-meta"><span>2026年4月23日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./50nen-jutaku-loan-kaite-shijou.html">
-        <span class="card-tag">市場動向</span>
-        <h2 class="card-title">50年住宅ローンの普及で変わる買い手の資金力——高額物件・広い家の売却チャンスにも</h2>
-        <p class="card-desc">最長50年の超長期住宅ローンの普及で、買主の資金計画はどう変わるのか。売却する側が知っておきたいポイントを解説します。</p>
-        <span class="card-meta"><span>2026年4月20日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./daisouzoku-jidai-seizen-baikyaku.html">
-        <span class="card-tag">相続・税金</span>
-        <h2 class="card-title">大相続時代の到来——生前売却で子どもの税負担を減らすという選択</h2>
-        <p class="card-desc">相続税の課税割合が上昇を続ける中、生前に不動産を売却して整理しておくメリットと注意点を解説します。</p>
-        <span class="card-meta"><span>2026年4月17日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./akiya-jishin-taisaku-baikyaku-kentou.html">
-        <span class="card-tag">相続・空き家</span>
-        <h2 class="card-title">空き家の耐震・防災リスクと向き合う——南海トラフ・首都直下地震のリスクを踏まえた売却という選択</h2>
+        <h3 class="card-title">空き家の耐震・防災リスクと向き合う——南海トラフ・首都直下地震のリスクを踏まえた売却という選択</h3>
         <p class="card-desc">南海トラフ・首都直下地震のリスクを踏まえ、管理が行き届かない空き家の売却を検討するポイントを解説します。</p>
         <span class="card-meta"><span>2026年4月14日</span><span class="card-more">読む ›</span></span>
       </a>
-      <a class="article-card" href="./2026zeisei-chuko-jutaku-loan-genzei.html">
-        <span class="card-tag">市場動向</span>
-        <h2 class="card-title">2026年度税制改正で拡充される中古住宅の住宅ローン減税——売却のチャンスに直結</h2>
-        <p class="card-desc">2026年度税制改正で中古住宅の住宅ローン減税の借入限度額が拡充されます。買い手の購買力向上が売却に与える影響を解説します。</p>
-        <span class="card-meta"><span>2026年4月11日</span><span class="card-more">読む ›</span></span>
+      </div>
+    </section>
+
+    <section class="theme-section" id="theme-sozoku">
+      <h2 class="theme-title">相続・登記・名義</h2>
+      <p class="theme-lead">相続した不動産の売却手順、相続登記や住所変更登記、共有名義・離婚時の整理などをまとめました。</p>
+      <div class="article-grid">
+<a class="article-card" href="./igon-daiyo-shintaku-sozoku-fudousan.html">
+        <span class="card-tag">相続・税金</span>
+        <h3 class="card-title">「遺言代用信託」とは？——預金凍結と同じく、相続不動産も「動かせない期間」に備える</h3>
+        <p class="card-desc">配偶者が亡くなると預金口座は凍結されます。実は不動産も遺産分割が終わるまで売却できません。遺言代用信託の仕組みと不動産の備え方を解説します。</p>
+        <span class="card-meta"><span>2026年9月28日</span><span class="card-more">読む ›</span></span>
       </a>
-      <a class="article-card" href="./chukojutaku-miryoku-baikyaku-appeal.html">
+<a class="article-card" href="./jusho-henko-toki-gimuka-baikyaku.html">
+        <span class="card-tag">不動産取引ガイド</span>
+        <h3 class="card-title">住所等変更登記の義務化、売却前に必ず確認したい実務ポイント</h3>
+        <p class="card-desc">2026年4月施行の住所等変更登記義務化。売却時に登記情報が未整備だと決済が止まるリスクも。確認すべきポイントを解説。</p>
+        <span class="card-meta"><span>2026年7月28日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./sozoku-baibai.html">
+        <span class="card-tag">相続・売却手順</span>
+        <h3 class="card-title">埼玉・春日部で相続した不動産を売却する手順【司法書士と連携】</h3>
+        <p class="card-desc">相続不動産を売却するまでの流れと必要な手続きを整理。司法書士と連携して進めるメリットも紹介します。</p>
+        <span class="card-meta"><span>2026年6月23日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./sozoku-toki-gimuuka.html">
+        <span class="card-tag">相続登記・法律</span>
+        <h3 class="card-title">相続登記義務化とは？2024年4月から何が変わったか解説</h3>
+        <p class="card-desc">2024年4月から相続登記が義務化され、怠ると10万円以下の過料の対象に。制度の内容と対応方法を解説します。</p>
+        <span class="card-meta"><span>2026年6月23日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./sozokuzei-kazei-taisho-baikyaku-mieruka.html">
+        <span class="card-tag">相続・空き家</span>
+        <h3 class="card-title">相続税の課税対象は10人に1人——申告漏れを防ぐには不動産の「見える化」から</h3>
+        <p class="card-desc">2024年の相続税課税割合は10.4%、東京都は20%に達しました。申告漏れを防ぐために重要な、不動産の資産価値の「見える化」について解説します。</p>
+        <span class="card-meta"><span>2026年6月13日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./sozoku-digital-shisan-uridoki.html">
+        <span class="card-tag">相続・空き家</span>
+        <h3 class="card-title">相続で見落としがちな「デジタル資産」——実家の売却・整理と合わせて進めたい相続手続き</h3>
+        <p class="card-desc">ネット銀行や証券口座などのデジタル資産は相続の際に見落とされがちです。実家の片付け・売却と合わせて確認したいポイントを解説します。</p>
+        <span class="card-meta"><span>2026年6月3日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./sumaato-touki-jusho-kanri.html">
         <span class="card-tag">売却準備</span>
-        <h2 class="card-title">中古戸建てが選ばれる理由——売却時にアピールしたい5つの魅力</h2>
-        <p class="card-desc">価格・立地・住環境など、中古戸建てが買い手に選ばれる理由を整理し、売却時のアピールポイントを解説します。</p>
-        <span class="card-meta"><span>2026年4月8日</span><span class="card-more">読む ›</span></span>
+        <h3 class="card-title">「スマート変更登記」で変わる住所管理——売却前に整理しておきたい登記実務のポイント</h3>
+        <p class="card-desc">2026年4月開始の「スマート変更登記」制度と、売却前に整理しておきたい登記実務のポイントを解説します。</p>
+        <span class="card-meta"><span>2026年5月26日</span><span class="card-more">読む ›</span></span>
       </a>
-      <a class="article-card" href="./fudousan-2026-tasouka-eria-tenbou.html">
-        <span class="card-tag">市場動向</span>
-        <h2 class="card-title">2026年の不動産市場は「多層化」へ——エリア別の明暗と売却タイミングの見極め方</h2>
-        <p class="card-desc">2026年の不動産市場はエリアによって価格動向が分かれるとの見方があります。売却タイミングを見極めるポイントを解説します。</p>
-        <span class="card-meta"><span>2026年4月5日</span><span class="card-more">読む ›</span></span>
+<a class="article-card" href="./fuufu-kyouyuu-meigi-baikyaku-zeimu.html">
+        <span class="card-tag">相続・税金</span>
+        <h3 class="card-title">共有名義不動産の売却——夫婦間の財産・名義・税金整理で知っておきたいこと</h3>
+        <p class="card-desc">離婚・相続で増える共有名義不動産の売却。財産分与や名義預金の考え方を解説します。</p>
+        <span class="card-meta"><span>2026年5月11日</span><span class="card-more">読む ›</span></span>
       </a>
-      <a class="article-card" href="./tenjou-shurui-naiken-shashin-inshou.html">
+<a class="article-card" href="./daisouzoku-jidai-seizen-baikyaku.html">
+        <span class="card-tag">相続・税金</span>
+        <h3 class="card-title">大相続時代の到来——生前売却で子どもの税負担を減らすという選択</h3>
+        <p class="card-desc">相続税の課税割合が上昇を続ける中、生前に不動産を売却して整理しておくメリットと注意点を解説します。</p>
+        <span class="card-meta"><span>2026年4月17日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./rikon-baikyaku-oobaroon-nini-baikyaku.html">
         <span class="card-tag">売却準備</span>
-        <h2 class="card-title">天井のデザインが内覧写真の印象を左右する——売却前に知っておきたい基礎知識</h2>
-        <p class="card-desc">天井のデザインは内覧写真や実際の内覧時の第一印象に影響します。売却前に知っておきたい基礎知識を解説します。</p>
-        <span class="card-meta"><span>2026年4月2日</span><span class="card-more">読む ›</span></span>
-      </a>
-      <a class="article-card" href="./rikon-baikyaku-oobaroon-nini-baikyaku.html">
-        <span class="card-tag">売却準備</span>
-        <h2 class="card-title">離婚時の不動産売却で知っておきたい、アンダーローン・オーバーローンと財産分与の実務</h2>
+        <h3 class="card-title">離婚時の不動産売却で知っておきたい、アンダーローン・オーバーローンと財産分与の実務</h3>
         <p class="card-desc">離婚に伴う不動産売却では、ローン残債と売却価格の関係が財産分与に大きく影響します。実務のポイントを解説します。</p>
         <span class="card-meta"><span>2026年3月30日</span><span class="card-more">読む ›</span></span>
       </a>
-    </div>
+      </div>
+    </section>
 
-    <div class="cta-box">
-      <h3>空き家・相続不動産のお悩み、無料でご相談ください</h3>
-      <p>片付け不要・相続登記未了OK・査定無料。売買実績500件超のKNホームが対応します。</p>
-      <a href="../index.html#contact" class="btn-gold" onclick="gtag('event', 'column_cta_click', {'article': 'column_index', 'position': 'bottom'});">📋 無料相談・お問い合わせはこちら</a>
-      <p style="margin-top:0.75rem; font-size:0.82rem; color:rgba(255,255,255,0.9);">📞 お電話：<a href="tel:0800-919-5566" style="color:inherit;" onclick="gtag('event', 'phone_click', {'link_location': 'column_index'});">0800-919-5566</a>（通話無料 / 受付10:00〜18:00 定休日：火・水）</p>
-    </div>
+    <section class="theme-section" id="theme-loan">
+      <h2 class="theme-title">住宅ローン・金利</h2>
+      <p class="theme-lead">金利の動きや買い手の資金計画が、売却価格や売り出し方にどう影響するかを解説します。</p>
+      <div class="article-grid">
+<a class="article-card" href="./reform-ikkatsu-loan-kaite-sougo-yosan-baikyaku.html">
+        <span class="card-tag">資金計画</span>
+        <h3 class="card-title">「リフォーム費用込み」で予算を組む買い手——売主が知っておきたい一体型ローンと総予算の考え方</h3>
+        <p class="card-desc">中古物件を買ってリノベーションする人は、物件価格にリフォーム費用や諸費用を足した総予算で購入を判断します。一体型ローンの仕組みと、売主が売り出し価格や資料づくりに活かせるポイントを解説します。</p>
+        <span class="card-meta"><span>2026年11月30日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./kaite-henzai-hiritsu-30percent-baikyaku-kakaku.html">
+        <span class="card-tag">市場動向</span>
+        <h3 class="card-title">買い手の「借りられる額」と「無理なく返せる額」——金利上昇局面で売り出し価格をどう考えるか</h3>
+        <p class="card-desc">政策金利が1%程度に上がり、買い手の借入余力は変わっています。返済比率30%の目安と金利別の毎月返済額の試算から、売り出し価格を考えるヒントを解説します。</p>
+        <span class="card-meta"><span>2026年10月22日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./jibun-ni-atta-jutaku-loan-kaite-baikyaku.html">
+        <span class="card-tag">買主目線</span>
+        <h3 class="card-title">買い手はどう住宅ローンを選ぶのか——借入先・金利タイプ・団信から読み解く売却のヒント</h3>
+        <p class="card-desc">買い手は借入先・金利タイプ・団信・諸費用をどう比べるのか。買い手の資金計画を知ることで見えてくる、売却価格の設定や交渉対応のヒントを解説します。</p>
+        <span class="card-meta"><span>2026年10月8日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./20dai-pairloan-choukiloan-baikyaku-shijou.html">
+        <span class="card-tag">市場動向</span>
+        <h3 class="card-title">20代の住宅購入急増とペアローン・超長期ローンの普及——新しい買い手層が不動産市場にもたらす変化</h3>
+        <p class="card-desc">20代の持ち家率が過去最高を更新。ペアローンや超長期ローンの普及を背景に、新しい買い手層が市場に参入している実態を解説します。</p>
+        <span class="card-meta"><span>2026年9月28日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./kinri-joushou-baikyaku-eikyou.html">
+        <span class="card-tag">不動産取引ガイド</span>
+        <h3 class="card-title">日銀の利上げが本格化、住宅ローン金利上昇は不動産売却にどう影響する？</h3>
+        <p class="card-desc">政策金利は31年ぶりの水準に。住宅ローン金利上昇局面で、ローンが残る実家・空き家の売却をどう考えるべきか解説します。</p>
+        <span class="card-meta"><span>2026年9月18日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./henkan-koteikinri-uridoki.html">
+        <span class="card-tag">不動産取引ガイド</span>
+        <h3 class="card-title">変動から固定への住宅ローン借り換えが急増中——負担増で「売却」も選択肢に</h3>
+        <p class="card-desc">フラット35への借換申込が前年度比3.4倍に急増。返済負担が重くなる場合の借り換えと売却の比較ポイントを解説します。</p>
+        <span class="card-meta"><span>2026年9月16日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./flat35-3percent-urikyaku-eikyou.html">
+        <span class="card-tag">不動産取引ガイド</span>
+        <h3 class="card-title">フラット35が過去最高水準へ——住宅ローン金利上昇は売却市場にどう影響する？</h3>
+        <p class="card-desc">フラット35は2026年4月の2.49%から9月には3.46%まで上昇。売却を考える際に押さえておきたいポイントを解説します。</p>
+        <span class="card-meta"><span>2026年9月9日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./jutaku-roan-genzei-tezan-saidaika.html">
+        <span class="card-tag">資金計画</span>
+        <h3 class="card-title">住宅ローン減税と税制改正を踏まえた「手残り最大化」の資金戦略</h3>
+        <p class="card-desc">査定価格＝手元に残るお金ではありません。譲渡所得税や3,000万円特別控除を踏まえた資金計画のポイントを解説します。</p>
+        <span class="card-meta"><span>2026年8月19日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./kinri-taipu-kaite-kounyuuryoku-baikyaku.html">
+        <span class="card-tag">市場動向</span>
+        <h3 class="card-title">住宅ローン金利のタイプが買い手の購買力を左右する——売り出し価格戦略への影響</h3>
+        <p class="card-desc">住宅ローン金利の上昇が買主の借入可能額に与える影響と、売却戦略への活かし方を解説します。</p>
+        <span class="card-meta"><span>2026年5月8日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./50nen-jutaku-loan-kaite-shijou.html">
+        <span class="card-tag">市場動向</span>
+        <h3 class="card-title">50年住宅ローンの普及で変わる買い手の資金力——高額物件・広い家の売却チャンスにも</h3>
+        <p class="card-desc">最長50年の超長期住宅ローンの普及で、買主の資金計画はどう変わるのか。売却する側が知っておきたいポイントを解説します。</p>
+        <span class="card-meta"><span>2026年4月20日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./2026zeisei-chuko-jutaku-loan-genzei.html">
+        <span class="card-tag">市場動向</span>
+        <h3 class="card-title">2026年度税制改正で拡充される中古住宅の住宅ローン減税——売却のチャンスに直結</h3>
+        <p class="card-desc">2026年度税制改正で中古住宅の住宅ローン減税の借入限度額が拡充されます。買い手の購買力向上が売却に与える影響を解説します。</p>
+        <span class="card-meta"><span>2026年4月11日</span><span class="card-more">読む ›</span></span>
+      </a>
+      </div>
+    </section>
+
+    <section class="theme-section" id="theme-mansion">
+      <h2 class="theme-title">マンション売却</h2>
+      <p class="theme-lead">管理・修繕積立金・法改正など、マンションを売る前に整理しておきたいポイントです。</p>
+      <div class="article-grid">
+<a class="article-card" href="./chuko-mansion-ochiana-5-baikyaku-junbi-shiryo.html">
+        <span class="card-tag">マンション売却</span>
+        <h3 class="card-title">買い手は「見えないリスク」を見ている——中古マンション売却前に揃えたい5つの確認資料</h3>
+        <p class="card-desc">中古マンションの買い手は耐震基準・修繕積立金・管理形態・周辺環境・ハザードマップをチェックします。売却前に準備しておきたい資料と伝え方を、売主目線で整理しました。</p>
+        <span class="card-meta"><span>2026年11月1日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./tawamansion-shuzen-futan-baikyaku.html">
+        <span class="card-tag">不動産市場動向</span>
+        <h3 class="card-title">タワーマンションの修繕積立金が高騰中——将来の負担を見据えた売却という選択</h3>
+        <p class="card-desc">タワマン修繕積立金の高騰と築30年前後の「崖」リスクを整理し、将来を見据えた資産の見直し方を解説します。</p>
+        <span class="card-meta"><span>2026年9月11日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./mansion-reform-hani-baikyaku-junbi.html">
+        <span class="card-tag">リフォーム・設備</span>
+        <h3 class="card-title">マンションのリフォームはどこまでできる？売却前に知っておきたい専有部分と共用部分の境界</h3>
+        <p class="card-desc">専有部分と共用部分の境界、管理規約の確認ポイント、売却前にリフォームすべきかどうかの考え方を解説します。</p>
+        <span class="card-meta"><span>2026年8月25日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./chikufuru-mansion-deguchi-senryaku-baikyaku.html">
+        <span class="card-tag">売却のタイミング</span>
+        <h3 class="card-title">築古マンションの「出口」、建て替え・敷地売却だけじゃない——法改正で高まる早期売却という選択肢</h3>
+        <p class="card-desc">2026年4月施行の改正区分所有法で決議要件が緩和されましたが、建て替え費用の負担は依然重く、早期売却という選択肢を解説します。</p>
+        <span class="card-meta"><span>2026年6月17日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./teiki-shakuya-chintai-shusen-baikyaku.html">
+        <span class="card-tag">売却のタイミング</span>
+        <h3 class="card-title">都心マンションで急増する「定期借家契約」——賃貸経営の出口戦略として売却も選択肢に</h3>
+        <p class="card-desc">港区で約4割に達するなど、都心マンションで急増する定期借家契約。賃貸経営を続けるか、今の価格で売却するかを考えるポイントを解説します。</p>
+        <span class="card-meta"><span>2026年6月9日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./mansion-kanri-ketsugi-kaisei.html">
+        <span class="card-tag">市場動向</span>
+        <h3 class="card-title">マンション管理組合の意思決定はどう変わる？——2026年法改正が資産価値・売却に与える影響</h3>
+        <p class="card-desc">2026年4月施行の改正区分所有法で決議ルールが変わります。売却前に知っておきたい影響を解説します。</p>
+        <span class="card-meta"><span>2026年5月20日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./chukomansion-kanri-taishin-shuzen-3ten.html">
+        <span class="card-tag">売却準備</span>
+        <h3 class="card-title">中古マンション売却前に整理しておきたい「管理・耐震・修繕積立金」の3点</h3>
+        <p class="card-desc">買主が重視する管理・耐震・修繕積立金の3点を売主目線で整理し、売却前の準備を解説します。</p>
+        <span class="card-meta"><span>2026年5月14日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./shuzenkin-neagari-tekisei-baikyaku.html">
+        <span class="card-tag">市場動向</span>
+        <h3 class="card-title">マンション管理費・修繕積立金の値上げラッシュ——「適正水準」を売却時にどう伝えるか</h3>
+        <p class="card-desc">全国で進む管理費・修繕積立金の値上げ。売却前に確認したい適正水準の考え方を解説します。</p>
+        <span class="card-meta"><span>2026年4月29日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./mansion-kanrikumiai-baisho-sekinin-saikosai.html">
+        <span class="card-tag">市場動向</span>
+        <h3 class="card-title">マンション共用部の漏水、管理組合が賠償責任を負う時代に——2026年最高裁判決と売却前の確認点</h3>
+        <p class="card-desc">2026年の最高裁判決で注目された管理組合の賠償責任。マンション売却前に確認しておきたいポイントを解説します。</p>
+        <span class="card-meta"><span>2026年4月23日</span><span class="card-more">読む ›</span></span>
+      </a>
+      </div>
+    </section>
+
+    <section class="theme-section" id="theme-kaite">
+      <h2 class="theme-title">買い手の視点・売却準備</h2>
+      <p class="theme-lead">買い手が物件のどこを見ているのかを知り、内見や情報の見せ方に活かすための記事です。</p>
+      <div class="article-grid">
+<a class="article-card" href="./chuko-kodate-reno-kai-mikiwame-baikyaku-sakimawari.html">
+        <span class="card-tag">売却の基礎知識</span>
+        <h3 class="card-title">リノベ目的の買い手は何を見ている？——売却前に整理しておきたい築年数・構造・劣化・法規制の5つの視点</h3>
+        <p class="card-desc">中古物件を買ってリノベーションする人は、築年数と耐震基準、構造、劣化のサイン、管理状態、法規制を見ています。売主が先回りして整理しておきたい資料と伝え方をまとめました。</p>
+        <span class="card-meta"><span>2026年11月23日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./ritchi-kankyo-hazard-baikyaku-sakimawari.html">
+        <span class="card-tag">売却の基礎知識</span>
+        <h3 class="card-title">買い手は「立地」をどう調べている？——売却前に資料でそろえておきたい徒歩分数・ハザード・周辺環境の情報</h3>
+        <p class="card-desc">買い手は物件の立地を、徒歩分数・生活利便・ハザードマップ・街の将来性などから調べています。売主が売却前に資料で先回りして示せる情報と、内覧時間帯の工夫をまとめました。</p>
+        <span class="card-meta"><span>2026年11月20日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./sumai-sagashi-mayoi-baikyaku-erabareru-kotsu.html">
+        <span class="card-tag">買主目線</span>
+        <h3 class="card-title">買い手はなぜ住まい探しで迷うのか——「選ばれる物件」になるための売却準備</h3>
+        <p class="card-desc">「良い物件なのに決めきれない」買い手の迷いの正体とは。買い手の比較の仕方を知ることで、内見の準備や情報の見せ方など「選ばれる売り方」のヒントが見えてきます。</p>
+        <span class="card-meta"><span>2026年10月8日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./uchimi-check-baikyaku-junbi.html">
+        <span class="card-tag">売却の準備</span>
+        <h3 class="card-title">内見で買い手がチェックする10のポイント——空き家・実家を売る前に知っておきたい準備</h3>
+        <p class="card-desc">買い手が内見で見るポイントを知れば、売却前にやるべきこと・やらなくてよいことが見えてきます。</p>
+        <span class="card-meta"><span>2026年9月17日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./chikufuru-toushika-jyuyou.html">
+        <span class="card-tag">売却の準備</span>
+        <h3 class="card-title">築古の木造住宅が投資家に注目される理由——「古いから売れない」とは限らない</h3>
+        <p class="card-desc">減価償却の仕組みから築古木造物件に注目する投資家層など、多様な買い手需要について解説します。</p>
+        <span class="card-meta"><span>2026年9月14日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./kodate-mansion-uriyasusa-hikaku.html">
+        <span class="card-tag">売却戦略</span>
+        <h3 class="card-title">戸建てとマンション、売りやすいのはどっち？——買主の選び方から考える売却戦略</h3>
+        <p class="card-desc">戸建てとマンションでは、買主が重視するポイントも売れやすさの傾向も異なります。買主の住宅選びの視点から、それぞれの売却戦略を解説します。</p>
+        <span class="card-meta"><span>2026年6月15日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./kaite-shiten-baikyaku-junbi.html">
+        <span class="card-tag">売却準備</span>
+        <h3 class="card-title">買主はここを見ている——マイホーム購入の基礎知識から逆算する売却準備</h3>
+        <p class="card-desc">マイホーム購入を検討する買主がチェックする流れや判断基準を知ることで、空き家・実家の売却準備に活かすポイントを解説します。</p>
+        <span class="card-meta"><span>2026年6月11日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./ai-souba-haaku-baikyaku-senryaku.html">
+        <span class="card-tag">売却準備</span>
+        <h3 class="card-title">売却でも進む「情報武装」——AIで相場・適正価格を把握しておくメリット</h3>
+        <p class="card-desc">買主のAI活用が進む中、売主側もAIで相場感を把握しておくメリットを解説します。</p>
+        <span class="card-meta"><span>2026年5月17日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./kosodate-sedai-appeal-baikyaku.html">
+        <span class="card-tag">売却準備</span>
+        <h3 class="card-title">子育て世代に選ばれる家の条件——売却時にアピールすべきポイント</h3>
+        <p class="card-desc">子育て世代が重視する住宅選びの視点を整理し、売却時のアピール方法を解説します。</p>
+        <span class="card-meta"><span>2026年5月2日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./chukoju-neraime-chikunen-baikyaku.html">
+        <span class="card-tag">売却準備</span>
+        <h3 class="card-title">「築20〜25年」の中古戸建てが狙い目と言われる理由——売却時に伝えたい強み</h3>
+        <p class="card-desc">耐震性・設備・価格のバランスが良いとされる「築20〜25年」の中古戸建て。売却時にアピールしたい強みを解説します。</p>
+        <span class="card-meta"><span>2026年4月26日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./chukojutaku-miryoku-baikyaku-appeal.html">
+        <span class="card-tag">売却準備</span>
+        <h3 class="card-title">中古戸建てが選ばれる理由——売却時にアピールしたい5つの魅力</h3>
+        <p class="card-desc">価格・立地・住環境など、中古戸建てが買い手に選ばれる理由を整理し、売却時のアピールポイントを解説します。</p>
+        <span class="card-meta"><span>2026年4月8日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./tenjou-shurui-naiken-shashin-inshou.html">
+        <span class="card-tag">売却準備</span>
+        <h3 class="card-title">天井のデザインが内覧写真の印象を左右する——売却前に知っておきたい基礎知識</h3>
+        <p class="card-desc">天井のデザインは内覧写真や実際の内覧時の第一印象に影響します。売却前に知っておきたい基礎知識を解説します。</p>
+        <span class="card-meta"><span>2026年4月2日</span><span class="card-more">読む ›</span></span>
+      </a>
+      </div>
+    </section>
+
+    <section class="theme-section" id="theme-tatemono">
+      <h2 class="theme-title">建物・耐震・リフォーム</h2>
+      <p class="theme-lead">建物の状態、耐震、インスペクション、リフォームの費用対効果など、建物面の準備を扱います。</p>
+      <div class="article-grid">
+<a class="article-card" href="./danne-reform-baikyaku-mae-hantei-mado-setsumei.html">
+        <span class="card-tag">売却の基礎知識</span>
+        <h3 class="card-title">売却前に断熱リフォームはすべき？——買い手が気にする窓・断熱と、売主が整えたい省エネ情報の考え方</h3>
+        <p class="card-desc">築年数の古い住宅は断熱性能が低いことが多く、買い手は購入後の省エネリフォームも含めて検討します。売却前に断熱改修を行うべきかの判断軸と、窓・断熱に関する情報を整えるポイントを解説します。</p>
+        <span class="card-meta"><span>2026年12月10日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./kaite-inspection-kibou-baikyaku-taiou-kashi-hoken.html">
+        <span class="card-tag">売却の流れ</span>
+        <h3 class="card-title">買い手から「インスペクションをしたい」と言われたら——売主が知っておきたい同意・立会い・結果の扱いと瑕疵保険の基礎知識</h3>
+        <p class="card-desc">中古住宅の買い手は、購入前にインスペクション（建物状況調査）を希望することがあります。売主が事前に知っておきたい同意・立会い・結果の扱い、既存住宅売買瑕疵保険との関係を解説します。</p>
+        <span class="card-meta"><span>2026年12月6日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./tatemono-joutai-inspection-baikyaku-mae-junbi.html">
+        <span class="card-tag">売却の基礎知識</span>
+        <h3 class="card-title">「リフォーム済み」だけでは伝わらない——売却前に整えたい建物の状態・耐震・インスペクションの基礎知識</h3>
+        <p class="card-desc">買い手は建物の状態や性能を、見た目だけでなく履歴や書類で確認したいと考えています。リフォームの記録、耐震基準、建物状況調査（インスペクション）の基礎知識と売却前の準備を解説します。</p>
+        <span class="card-meta"><span>2026年11月20日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./mokuzou-chukousou-shisan-kachi.html">
+        <span class="card-tag">住宅の資産性</span>
+        <h3 class="card-title">木造建築技術の進化から考える、木造住宅の資産価値</h3>
+        <p class="card-desc">CLTなど木造建築技術の進化と中高層木造建築の広がりから、木造戸建て住宅の資産価値を考えます。</p>
+        <span class="card-meta"><span>2026年9月13日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./shuzen-hiyou-koutou-yuusen-junni.html">
+        <span class="card-tag">資金計画</span>
+        <h3 class="card-title">住宅の修繕費用が高騰中——「直して住み続ける」か「今の価格で売る」かの判断軸</h3>
+        <p class="card-desc">外壁塗装・屋根修理の費用は過去5年で2割以上上昇。修繕にお金をかけるか、今の価格で売るかを判断する考え方を解説します。</p>
+        <span class="card-meta"><span>2026年9月8日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./shouene-kijun-kyouka-baikyaku-kachi.html">
+        <span class="card-tag">不動産取引ガイド</span>
+        <h3 class="card-title">省エネ基準強化で変わる不動産価値——「説明できる物件」が売れる時代に</h3>
+        <p class="card-desc">2026年の省エネ基準強化で、中古住宅の売却にも「性能を説明できるかどうか」が影響し始めています。売主が取るべき対策を解説。</p>
+        <span class="card-meta"><span>2026年8月5日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./taishin-seino-baikyaku-setsumei.html">
+        <span class="card-tag">売却準備</span>
+        <h3 class="card-title">「地震に強い家」の耐震性能、売却時にどう伝える？——旧耐震・新耐震と耐震等級の基礎知識</h3>
+        <p class="card-desc">旧耐震・新耐震基準の境目は1981年6月。耐震等級や耐震基準適合証明書など、売却時に耐震性能を正しく伝えるポイントを整理します。</p>
+        <span class="card-meta"><span>2026年7月15日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./mokuzou-zaishitsu-madori-jiyuudo.html">
+        <span class="card-tag">住宅の資産性</span>
+        <h3 class="card-title">木造建材の進化と間取りの自由度——中古の木造住宅でもリノベーションで理想の間取りは実現できる</h3>
+        <p class="card-desc">集成材やCLTなど建材の進化と、在来軸組工法の間取り変更の自由度を解説。中古の木造住宅もリノベーション前提の売却で強みになります。</p>
+        <span class="card-meta"><span>2026年7月8日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./unit-bath-size-baikyaku-reform.html">
+        <span class="card-tag">売却準備</span>
+        <h3 class="card-title">売却前の浴室リフォーム、費用対効果はある？ユニットバスのサイズ規格から考える</h3>
+        <p class="card-desc">ユニットバスのサイズ規格（1216・1616など）を踏まえ、空き家・実家の売却前に浴室リフォームをすべきかどうかの考え方を解説します。</p>
+        <span class="card-meta"><span>2026年6月7日</span><span class="card-more">読む ›</span></span>
+      </a>
+      </div>
+    </section>
+
+    <section class="theme-section" id="theme-tochi">
+      <h2 class="theme-title">土地・法規制</h2>
+      <p class="theme-lead">地目・再建築・接道など、土地や法規制が売却に与える影響を解説します。</p>
+      <div class="article-grid">
+<a class="article-card" href="./chimoku-baikyaku-mae-kakunin-nouchi-sanrin.html">
+        <span class="card-tag">土地・法規制</span>
+        <h3 class="card-title">売却前に確認したい「地目」——田・畑・山林・雑種地は宅地と何が違い、売却にどう影響するか</h3>
+        <p class="card-desc">土地の用途区分である「地目」は、売却のしやすさや手続きに影響します。相続した田畑・山林・雑種地を売る前に確認したいポイントを、売主目線で整理しました。</p>
+        <span class="card-meta"><span>2026年11月12日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./tochi-tatemono-shisan-kachi-baikyaku-satei.html">
+        <span class="card-tag">査定・価格</span>
+        <h3 class="card-title">家の価値は「土地」と「建物」で別々に見られる——築年数が進んだ家を売るときの査定の考え方</h3>
+        <p class="card-desc">家の査定では土地と建物の価値が別々に見られ、築年数が進むほど土地の評価が中心になります。接道や用途地域などの土地条件を含め、売却前に押さえたい考え方を解説します。</p>
+        <span class="card-meta"><span>2026年11月1日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./saikenchiku-kahi-baikyaku-check.html">
+        <span class="card-tag">売却準備</span>
+        <h3 class="card-title">再建築の可否は売却価格を左右する——古家付き土地・空き家を売る前に確認したい接道・法規制のポイント</h3>
+        <p class="card-desc">接道義務・セットバック・既存不適格など、再建築の可否に関わる法規制を整理し、古家付き土地・空き家の売却前の注意点を解説します。</p>
+        <span class="card-meta"><span>2026年5月29日</span><span class="card-more">読む ›</span></span>
+      </a>
+      </div>
+    </section>
+
+    <section class="theme-section" id="theme-shikin">
+      <h2 class="theme-title">売却のタイミング・資金計画</h2>
+      <p class="theme-lead">売り時の考え方、手取りの計算、住み替え・移住の資金計画など、お金とタイミングの記事です。</p>
+      <div class="article-grid">
+<a class="article-card" href="./baikyaku-shikin-keikaku-shohiyou-tedori.html">
+        <span class="card-tag">資金計画</span>
+        <h3 class="card-title">売却は「売れた金額」ではなく「手取り」で考える——仲介手数料・登記・税金など売却時の諸費用の基礎知識</h3>
+        <p class="card-desc">不動産売却では、売れた金額から仲介手数料・登記費用・税金などの諸費用が引かれます。手取りの考え方と、800万円以下の物件で上限が変わった仲介手数料の特例を解説します。</p>
+        <span class="card-meta"><span>2026年11月12日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./uridoki-hanbai-jiki.html">
+        <span class="card-tag">売却の準備</span>
+        <h3 class="card-title">不動産の「売り時」はいつ？繁忙期・閑散期から考える売却タイミング</h3>
+        <p class="card-desc">買い手が動く繁忙期（1〜3月・9〜10月）と、空き家・相続不動産ならではの売却タイミングの考え方を解説します。</p>
+        <span class="card-meta"><span>2026年9月15日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./sumikae-shikin-keikaku.html">
+        <span class="card-tag">売却の準備</span>
+        <h3 class="card-title">住み替えの資金計画は「今の家がいくらで売れるか」から逆算する</h3>
+        <p class="card-desc">住み替えの資金計画で最初に確認すべき「今の家の売却価格」の重要性を解説します。</p>
+        <span class="card-meta"><span>2026年9月12日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./chihou-ijuu-jitaku-baikyaku.html">
+        <span class="card-tag">売却のタイミング</span>
+        <h3 class="card-title">現役世代の地方移住が加速——移住資金を確保するための「今の家の売却」という選択</h3>
+        <p class="card-desc">2025年の移住相談件数は5年連続で過去最多を更新。移住を実現するための資金計画と、今の家を売却するタイミングの考え方を解説します。</p>
+        <span class="card-meta"><span>2026年7月12日</span><span class="card-more">読む ›</span></span>
+      </a>
+      </div>
+    </section>
+
+    <section class="theme-section" id="theme-keiyaku">
+      <h2 class="theme-title">契約・告知・トラブル</h2>
+      <p class="theme-lead">売買契約の注意点、告知義務、保険トラブルなど、売却時のリスクを避けるための情報です。</p>
+      <div class="article-grid">
+<a class="article-card" href="./baikyaku-keiyaku-juuyoujikou-tebatsuke-kyoukai-tokuyaku.html">
+        <span class="card-tag">売却の流れ</span>
+        <h3 class="card-title">売買契約の「わかったつもり」を防ぐ——売主が契約前に整理しておきたい手付解除・契約不適合責任・境界・特約のポイント</h3>
+        <p class="card-desc">不動産売却の契約では、手付解除、契約不適合責任、境界・越境、特約事項の確認不足がトラブルのもとになります。売主が契約前に整理しておきたいポイントを基礎から解説します。</p>
+        <span class="card-meta"><span>2026年11月23日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./kasai-hoken-sagi-baikyaku-mae-shuuri-chuui.html">
+        <span class="card-tag">防犯・トラブル</span>
+        <h3 class="card-title">「保険で無料修理」の勧誘に注意——売却前の空き家・実家が狙われやすい火災保険トラブルと対処法</h3>
+        <p class="card-desc">自然災害の後に増える「火災保険で無料修理できます」という勧誘トラブル。売却を考える空き家・実家の所有者が気をつけたい手口と、契約前に確認したいポイントを解説します。</p>
+        <span class="card-meta"><span>2026年10月22日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./suigai-kaizoku-baikyaku-kokuchigimu.html">
+        <span class="card-tag">売却準備</span>
+        <h3 class="card-title">床上浸水は火災保険で補償される？——浸水歴のある不動産を売却する際に知っておきたいこと</h3>
+        <p class="card-desc">火災保険の水災補償の仕組みと、浸水歴のある不動産を売却する際の告知義務について解説します。</p>
+        <span class="card-meta"><span>2026年9月28日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./jikobukken-kodokushi-kokuchigimu.html">
+        <span class="card-tag">相続・空き家</span>
+        <h3 class="card-title">孤独死は必ず「事故物件」になる？——売却時に知っておきたい告知義務とガイドライン</h3>
+        <p class="card-desc">国交省ガイドラインに基づく孤独死・事故物件の告知義務の考え方を解説します。</p>
+        <span class="card-meta"><span>2026年5月5日</span><span class="card-more">読む ›</span></span>
+      </a>
+      </div>
+    </section>
+
+    <section class="theme-section" id="theme-market">
+      <h2 class="theme-title">市場動向・法改正・政策</h2>
+      <p class="theme-lead">価格動向、制度変更、政策の動きなど、売却判断の背景となる情報をまとめました。</p>
+      <div class="article-grid">
+<a class="article-card" href="./juuseikatsu-kihon-keikaku-hirosa-kijun-baikyaku.html">
+        <span class="card-tag">制度・政策</span>
+        <h3 class="card-title">「家の広さ」の国の目安が見直された——住生活基本計画の改定が売却と中古市場に与える影響</h3>
+        <p class="card-desc">2026年3月に改定された住生活基本計画で、住宅の広さの目安をめぐる考え方が変わりました。コンパクトな住まいへの評価が変わる中、売却時に押さえたい広さの見せ方を解説します。</p>
+        <span class="card-meta"><span>2026年10月8日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./saitama-shinchiku-chuko-kakaku-doukou-202608.html">
+        <span class="card-tag">市場動向</span>
+        <h3 class="card-title">【2026年8月データ】埼玉県の新築・中古一戸建て価格動向——新築は横ばい、中古は大幅上昇の背景</h3>
+        <p class="card-desc">東京カンテイの最新データをもとに、埼玉県の新築・中古一戸建て価格の動向を分析。中古は前月比+8.4％と大きく上昇しました。</p>
+        <span class="card-meta"><span>2026年9月25日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./mansion-kodate-ondosa.html">
+        <span class="card-tag">不動産市場動向</span>
+        <h3 class="card-title">マンションは高騰続く、戸建・土地は踊り場に？——国交省データで見る資産クラス別の温度差</h3>
+        <p class="card-desc">国交省データで見ると、マンション価格は前年比+8〜9％台の上昇が継続する一方、戸建・住宅地は伸びが鈍化。資産クラス別の値動きの違いを解説します。</p>
+        <span class="card-meta"><span>2026年8月30日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./fudousan-kakaku-shisu-tenbou.html">
+        <span class="card-tag">不動産市場動向</span>
+        <h3 class="card-title">国交省データで見る住宅価格の現状と5年後の展望——南関東圏（埼玉）の戸建・住宅地価格を検証する</h3>
+        <p class="card-desc">国交省「不動産価格指数」で南関東圏の戸建・住宅地価格を検証。上昇の勢いに変化の兆しが見える中、今後5年をどう考えるか解説します。</p>
+        <span class="card-meta"><span>2026年8月16日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./fudosan-deguchi-senryaku.html">
+        <span class="card-tag">不動産市場動向</span>
+        <h3 class="card-title">大手ハウスメーカーが北米に活路、人口減少時代の不動産「出口戦略」とは</h3>
+        <p class="card-desc">住友林業・積水ハウス・大和ハウス・大東建託が相次いで北米で数千億円規模の事業拡大。国内の住宅需要縮小を見据えた不動産の出口戦略を解説します。</p>
+        <span class="card-meta"><span>2026年8月6日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./fudousan-seisaku-2026.html">
+        <span class="card-tag">不動産政策</span>
+        <h3 class="card-title">骨太方針2026から考える、現状と今後の不動産業界の行方</h3>
+        <p class="card-desc">空き家900万戸・管理不全空家と固定資産税6倍・所有者不明土地・相続登記義務化など、不動産を取り巻く政策の現状と今後を解説します。</p>
+        <span class="card-meta"><span>2026年7月23日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./fudousan-houkaisei-2026-mikiwame.html">
+        <span class="card-tag">不動産取引ガイド</span>
+        <h3 class="card-title">2026年の不動産法改正まとめ——「売れる状態」を整えてから売却を始めるべき理由</h3>
+        <p class="card-desc">住所等変更登記の義務化、省エネ基準強化、住宅ローン減税の見直し。2026年に売却を考える方が押さえておきたい制度変更をまとめました。</p>
+        <span class="card-meta"><span>2026年7月22日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./fudousan-2026-tasouka-eria-tenbou.html">
+        <span class="card-tag">市場動向</span>
+        <h3 class="card-title">2026年の不動産市場は「多層化」へ——エリア別の明暗と売却タイミングの見極め方</h3>
+        <p class="card-desc">2026年の不動産市場はエリアによって価格動向が分かれるとの見方があります。売却タイミングを見極めるポイントを解説します。</p>
+        <span class="card-meta"><span>2026年4月5日</span><span class="card-more">読む ›</span></span>
+      </a>
+      </div>
+    </section>
+
+    <section class="theme-section" id="theme-knowledge">
+      <h2 class="theme-title">住まいの知識・新技術</h2>
+      <p class="theme-lead">建築の言葉や新しい住宅技術など、住まいに関する豆知識です。</p>
+      <div class="article-grid">
+<a class="article-card" href="./3d-printer-jyutaku-shisan-kachi.html">
+        <span class="card-tag">住宅の資産性</span>
+        <h3 class="card-title">3Dプリンター住宅は資産価値にどう影響する？新技術と中古住宅市場の今後</h3>
+        <p class="card-desc">低価格・短工期が魅力の3Dプリンター住宅。日本での課題と、中古住宅市場・資産価値への影響を考えます。</p>
+        <span class="card-meta"><span>2026年8月31日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./perovskite-taiyoden-jyutaku-shisankachi.html">
+        <span class="card-tag">住宅の資産性</span>
+        <h3 class="card-title">次世代太陽電池「ペロブスカイト」が普及すると、既存住宅の資産価値はどう変わる？</h3>
+        <p class="card-desc">日本発の次世代太陽電池「ペロブスカイト」が普及した場合、既存の戸建て・空き家の資産価値や売却にどう影響するかを解説します。</p>
+        <span class="card-meta"><span>2026年6月5日</span><span class="card-more">読む ›</span></span>
+      </a>
+<a class="article-card" href="./kenchiku-yurai-kotoba-jiyutaku.html">
+        <span class="card-tag">住まいの豆知識</span>
+        <h3 class="card-title">「大黒柱」「敷居が高い」——建築に由来する日本語と、家づくりの知恵</h3>
+        <p class="card-desc">日常的に使う言葉の中には建築に由来するものが数多くあります。言葉の背景を通じて、日本の住まいの文化と知恵を紹介します。</p>
+        <span class="card-meta"><span>2026年6月1日</span><span class="card-more">読む ›</span></span>
+      </a>
+      </div>
+    </section>
+
+    <!--themes-end-->
 
   </div>
 
