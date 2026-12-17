@@ -1,8 +1,8 @@
 {
   "source_blog": "https://smile.re-agent.info/blog/",
   "description": "戸建てリノベINFO(smile.re-agent.info)の記事とKNホームコラムの対応ログ。post_idが既知のものはチェック時にスキップされる。",
-  "last_checked_at": "2026-12-10",
-  "last_known_published_date": "2026-12-07",
+  "last_checked_at": "2026-12-17",
+  "last_known_published_date": "2026-12-12",
   "articles": [
     {
       "post_id": 13513,
@@ -515,6 +515,21 @@
       "title": "第4回 購入後のリフォームは省エネを検討する:快適さと光熱費を両立させる",
       "status": "published",
       "kn_home_file": "column/danne-reform-baikyaku-mae-hantei-mado-setsumei.html"
+    },
+    {
+      "post_id": 13808,
+      "date": "2026-12-12",
+      "title": "【第1回】不動産売却の媒介契約はどれを選ぶ？一般・専任・専属専任の違いと注意点",
+      "status": "published",
+      "kn_home_file": "column/baikai-keiyaku-ippan-senin-sensokusenin-chigai-baikyaku.html"
+    },
+    {
+      "post_id": 13805,
+      "date": "2026-12-11",
+      "title": "木造ビルとは？メリット・デメリットをわかりやすく解説",
+      "status": "skipped",
+      "kn_home_file": null,
+      "reason": "中高層の木造ビル（事業用）の建築・投資向け解説で、空き家・相続不動産の売却読者との関連が弱いため"
     }
   ],
   "check_note_2026-11-12": "11/06・11/09のチェックはweb_fetchが空応答を返していたのに「新着なし」と記録していた(誤り)。11/12にブラウザで確認し、13770(11/09公開)・13774(11/12公開)を検知。以後、月アーカイブや?m=が空応答のときは「新着なし」と判断せずブラウザで再確認すること"
